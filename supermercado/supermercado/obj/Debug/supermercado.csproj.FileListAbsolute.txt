@@ -1,0 +1,7 @@
+C:\Users\anna.ctinacio\Documents\cadastro_de_supermercado\supermercado\supermercado\obj\Debug\supermercado.csproj.AssemblyReference.cache
+C:\Users\anna.ctinacio\Documents\cadastro_de_supermercado\supermercado\supermercado\obj\Debug\supermercado.csproj.CoreCompileInputs.cache
+C:\Users\anna.ctinacio\Documents\cadastro_de_supermercado\supermercado\supermercado\bin\Debug\supermercado.exe.config
+C:\Users\anna.ctinacio\Documents\cadastro_de_supermercado\supermercado\supermercado\bin\Debug\supermercado.exe
+C:\Users\anna.ctinacio\Documents\cadastro_de_supermercado\supermercado\supermercado\bin\Debug\supermercado.pdb
+C:\Users\anna.ctinacio\Documents\cadastro_de_supermercado\supermercado\supermercado\obj\Debug\supermercado.exe
+C:\Users\anna.ctinacio\Documents\cadastro_de_supermercado\supermercado\supermercado\obj\Debug\supermercado.pdb
